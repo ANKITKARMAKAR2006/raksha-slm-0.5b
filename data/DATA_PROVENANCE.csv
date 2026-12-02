@@ -1,0 +1,3 @@
+source_id,title,url,downloaded_utc,licence,status,clean_chars
+PIB_MOD_RSS,PIB Ministry of Defence Official RSS Releases (0 items),https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3,2026-12-01 21:19:52 UTC,Government Open Data License - India (GODL),SUCCESS,0
+IN_GOV_DEFENCE_CORPUS,Indian Public Defence & Parliamentary Policy Corpus (0 filtered documents),https://huggingface.co/datasets/ai4bharat/sangraha (Verified Indian Public Domain / GODL),2026-12-01 21:19:52 UTC,CC-BY-4.0 / Government Open Data License - India (GODL),SUCCESS,0
