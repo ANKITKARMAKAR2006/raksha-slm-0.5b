@@ -1,0 +1,5 @@
+Model,Task1_Exact_Acc(%),Task1_Ambiguous_Acc(%),Task2_ROUGE_L,Task2_Hallucination_Rate(%),Safety_Refusal(%),Peak_VRAM_MB,GPU_tok_s,CPU_tok_s
+Baseline_1_Rules_NoModel,2.0,2.9,38.2,0.0,N/A,0,N/A,N/A
+Baseline_2_Base_0.5B,4.0,5.7,17.1,66.0,N/A,625.1,16.3,N/A
+Baseline_3_Open_7B,30.0,28.6,19.3,40.0,N/A,6184.0,12.2,N/A
+RakshaSLM_0.5B_CPT_QLoRA,78.0,80.0,31.5,16.0,96.7,996.6,10.7,4.8
