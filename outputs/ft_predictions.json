@@ -1,0 +1,602 @@
+[
+  {
+    "id": "TEST_001",
+    "task": "task1_acronym",
+    "target": "General Staff Qualitative Requirements \u2014 Detailed operational and technical specifications formulated by the Army for new equipment.",
+    "prediction": "General Staff Qualitative Requirements \u2014 Operational and technical performance parameters defined by the Armed Forces for equipment acquisition."
+  },
+  {
+    "id": "TEST_002",
+    "task": "task1_acronym",
+    "target": "Directorate General of Quality Assurance \u2014 Organisation ensuring quality standards for land and naval defence equipment supplied to the Armed Forces.",
+    "prediction": "Directorate General of Quality Assurance \u2014 Unified quality assurance body under the Ministry of Defence ensuring compliance with quality standards across the armed forces."
+  },
+  {
+    "id": "TEST_003",
+    "task": "task1_acronym",
+    "target": "Maintenance, Repair and Overhaul \u2014 Lifecycle sustainment infrastructure and services required to keep defence platforms operational.",
+    "prediction": "Maintenance, Repair and Overhaul \u2014 Long-term capital asset sustainment program involving routine maintenance, scheduled overhauls, and planned preventive maintenance."
+  },
+  {
+    "id": "TEST_004",
+    "task": "task1_acronym",
+    "target": "Lowest Bidder \u2014 The commercially lowest-quoted vendor among those declared technically compliant by the evaluation committee.",
+    "prediction": "Lowest Bidder \u2014 The commercially lowest-quoted vendor among those eligible under the tender call."
+  },
+  {
+    "id": "TEST_005",
+    "task": "task1_acronym",
+    "target": "Request for Proposal \u2014 Formal solicitation document inviting binding technical and commercial bids from shortlisted vendors.",
+    "prediction": "Request for Proposal \u2014 Formal invitation received to a manufacturer to submit a detailed technical and commercial bid document."
+  },
+  {
+    "id": "TEST_006",
+    "task": "task1_acronym",
+    "target": "Performance Bank Guarantee \u2014 Financial guarantee furnished by a supplier ensuring faithful execution of contractual obligations.",
+    "prediction": "Performance Based Buy \u2014 Highest bidders guaranteed fixed-price contract under DAP 114 for capital acquisition."
+  },
+  {
+    "id": "TEST_007",
+    "task": "task1_acronym",
+    "target": "Request for Information \u2014 Initial market survey notice issued to vendors to assess available technologies and capabilities before tender framing.",
+    "prediction": "Request for Information \u2014 Initial public call to tender document requesting vendor qualifications and technical proposals from vendors."
+  },
+  {
+    "id": "TEST_008",
+    "task": "task1_acronym",
+    "target": "Innovations for Defence Excellence \u2014 Flagship MoD initiative funding startups and MSMEs to develop dual-use and defence technologies.",
+    "prediction": "Innovations for Defence Excellence \u2014 Government initiative aimed at accelerating indigenisation through technology transfer, prototype development, and commercialisation."
+  },
+  {
+    "id": "TEST_009",
+    "task": "task1_acronym",
+    "target": "Lowest Bidder \u2014 The commercially lowest-quoted vendor among those declared technically compliant by the evaluation committee.",
+    "prediction": "Lowest Bidder \u2014 The commercially lowest-quoted vendor among those eligible under the Procurement Rules."
+  },
+  {
+    "id": "TEST_010",
+    "task": "task1_acronym",
+    "target": "Original Equipment Manufacturer \u2014 The primary company that designs and manufactures the original defence platform or subsystem.",
+    "prediction": "Original Equipment Manufacturer \u2014 The primary entity that designs, manufactures, and delivers the initial capital acquisition package of a government acquisition."
+  },
+  {
+    "id": "TEST_011",
+    "task": "task1_acronym",
+    "target": "Defence Acquisition Procedure \u2014 Overarching policy framework governing capital procurement for the Indian Armed Forces.",
+    "prediction": "Defence Acquisition Procedure \u2014 Overarching policy framework governing capital acquisition across the Armed Forces."
+  },
+  {
+    "id": "TEST_012",
+    "task": "task1_acronym",
+    "target": "Emergency Procurement \u2014 Fast-track acquisition route invoked to address urgent operational capability gaps of the Armed Forces.",
+    "prediction": "Emergency Procurement \u2014 Fast-track acquisition route prioritising urgent requirements under emergency circumstances."
+  },
+  {
+    "id": "TEST_013",
+    "task": "task1_acronym",
+    "target": "Qualitative Requirements \u2014 Technical and operational performance parameters specified by the Services for equipment procurement.",
+    "prediction": "Qualitative Requirements \u2014 Operational and technical performance parameters specified by the Ministry of Defence for capital acquisitions."
+  },
+  {
+    "id": "TEST_014",
+    "task": "task1_acronym",
+    "target": "Defence Procurement Board \u2014 Apex body under the Defence Secretary that scrutinises capital acquisition proposals prior to DAC approval.",
+    "prediction": "Defence Procurement Board \u2014 Apex body under the Defence Secretary that scrutinises capital acquisition proposals before financial sanction."
+  },
+  {
+    "id": "TEST_015",
+    "task": "task1_acronym",
+    "target": "Air Staff Requirements \u2014 Operational and technical performance parameters formulated by the Indian Air Force for aerospace acquisitions.",
+    "prediction": "Air Staff Requirements \u2014 Operational and technical performance parameters specified by the Air Force for aircraft and weapons."
+  },
+  {
+    "id": "TEST_016",
+    "task": "task1_acronym",
+    "target": "Technical Evaluation Committee \u2014 Committee appointed to assess whether vendor bids meet the stipulated Qualitative Requirements.",
+    "prediction": "Technical Evaluation Committee \u2014 Expert panel appointed to assess vendor bids and determine contract eligibility based on technical performance metrics."
+  },
+  {
+    "id": "TEST_017",
+    "task": "task1_acronym",
+    "target": "Indigenously Designed, Developed and Manufactured \u2014 Highest priority acquisition category under DAP 2020 requiring indigenous design and at least 50% local content.",
+    "prediction": "Indigenously Designed, Developed and Manufactured \u2014 Highest priority acquisition category under DAP 2020 requiring indigenous design, development and manufacture."
+  },
+  {
+    "id": "TEST_018",
+    "task": "task1_acronym",
+    "target": "Naval Staff Qualitative Requirements \u2014 Operational and technical performance specifications defined by the Indian Navy for maritime systems.",
+    "prediction": "Naval Staff Qualitative Requirements \u2014 Operational performance parameters defined by the Navy for naval vessels."
+  },
+  {
+    "id": "TEST_019",
+    "task": "task1_acronym",
+    "target": "Ordnance Factory Board \u2014 Erstwhile apex organisation overseeing Indian ordnance factories prior to corporatisation into seven DPSUs.",
+    "prediction": "Office of Defence BF - Defence Policy Committee body under the Ministry of Defence handling strategic defence procurement matters."
+  },
+  {
+    "id": "TEST_020",
+    "task": "task1_acronym",
+    "target": "Technical Evaluation Committee \u2014 Committee appointed to assess whether vendor bids meet the stipulated Qualitative Requirements.",
+    "prediction": "Technical Evaluation Committee \u2014 Expert panel appointed to assess tender proposals and determine eligibility for commercial bids."
+  },
+  {
+    "id": "TEST_021",
+    "task": "task1_acronym",
+    "target": "Acceptance of Necessity \u2014 Formal in-principle approval granted by the Defence Acquisition Council to initiate a capital acquisition.",
+    "prediction": "Acceptance of Necessity \u2014 Formal approval granted by the Ministry of Defence for procuring equipment not covered under regular capital acquisition programmes."
+  },
+  {
+    "id": "TEST_022",
+    "task": "task1_acronym",
+    "target": "Defence Public Sector Undertaking \u2014 Government-owned enterprise under the Department of Defence Production manufacturing defence platforms and systems.",
+    "prediction": "Defence Procurement Services \u2014 Government-owned company providing technical assistance, training, and equipment for indigenous defence projects."
+  },
+  {
+    "id": "TEST_023",
+    "task": "task1_acronym",
+    "target": "No Cost No Commitment \u2014 Trial basis under which vendors demonstrate equipment without financial liability or purchase obligation on the MoD.",
+    "prediction": "No Cost No Commitment \u2014 Minimum capital expenditure guarantee without financial obligation."
+  },
+  {
+    "id": "TEST_024",
+    "task": "task1_acronym",
+    "target": "Transfer of Technology \u2014 Contractual sharing of manufacturing know-how, design data, and production processes to an Indian entity.",
+    "prediction": "Transfer of Technology \u2014 Formal transfer of patented technology or design details from a foreign entity to a domestic manufacturer."
+  },
+  {
+    "id": "TEST_025",
+    "task": "task1_acronym",
+    "target": "Performance Based Logistics \u2014 Long-term sustainment contract tying vendor payments to guaranteed equipment availability levels.",
+    "prediction": "Performance Based Logistics \u2014 Long-term sustainment contract tied to operational availability and quality metrics."
+  },
+  {
+    "id": "TEST_026",
+    "task": "task1_acronym",
+    "target": "Bharat Electronics Limited \u2014 Navratna Defence PSU manufacturing radars, electronic warfare systems, and tactical communications.",
+    "prediction": "Bharat Electronics Limited \u2014 Defence PSU manufacturing high-end electronic components for the Indian Armed Forces."
+  },
+  {
+    "id": "TEST_027",
+    "task": "task1_acronym",
+    "target": "Defence Acquisition Council \u2014 Highest decision-making body in the Ministry of Defence chaired by the Raksha Mantri for capital acquisitions.",
+    "prediction": "Defence Acquisition Council \u2014 Highest decision-making body under the Ministry of Defence approving capital acquisitions."
+  },
+  {
+    "id": "TEST_028",
+    "task": "task1_acronym",
+    "target": "Cabinet Committee on Security \u2014 Apex Union Cabinet body approving high-value defence capital acquisitions above delegated financial powers.",
+    "prediction": "Crown Commercial Services \u2014 Publicly quoted price submitted by the Government of India to private companies for capital acquisition services."
+  },
+  {
+    "id": "TEST_029",
+    "task": "task1_acronym",
+    "target": "Contract Negotiation Committee \u2014 Empowered committee that negotiates price, delivery schedule, and contractual terms with the L1 vendor.",
+    "prediction": "Contract Negotiation Committee \u2014 Highest decision-making body under the CDF for capital acquisitions."
+  },
+  {
+    "id": "TEST_030",
+    "task": "task1_acronym",
+    "target": "Transfer of Technology \u2014 Contractual sharing of manufacturing know-how, design data, and production processes to an Indian entity.",
+    "prediction": "Transfer of Technology \u2014 Formal transfer of patented technical know-how from the original manufacturer to a foreign supplier."
+  },
+  {
+    "id": "TEST_031",
+    "task": "task1_acronym",
+    "target": "Foreign Military Sales \u2014 United States government-administered program for defence exports to partner nations.",
+    "prediction": "Foreign Military Sales \u2014 Foreign entities purchasing military equipment, services, and support from India."
+  },
+  {
+    "id": "TEST_032",
+    "task": "task1_acronym",
+    "target": "Request for Proposal \u2014 Formal solicitation document inviting binding technical and commercial bids from shortlisted vendors.",
+    "prediction": "Request for Proposal \u2014 Formal invitation received by vendors to compete for government contract acquisition."
+  },
+  {
+    "id": "TEST_033",
+    "task": "task1_acronym",
+    "target": "Competent Financial Authority \u2014 Designated authority empowered under delegated financial powers to accord expenditure sanction.",
+    "prediction": "Contract Forgiveness Agreement \u2014 Formal contract termination clause allowing vendor financial relief under strict performance benchmarks."
+  },
+  {
+    "id": "TEST_034",
+    "task": "task1_acronym",
+    "target": "Defence Research and Development Organisation \u2014 Premier R&D agency under the Ministry of Defence developing indigenous military technologies and systems.",
+    "prediction": "Defence Research and Development Organisation \u2014 Leading agency specialising in indigenous weaponisation and indigenously designed defence technologies."
+  },
+  {
+    "id": "TEST_035",
+    "task": "task1_acronym",
+    "target": "Government-to-Government \u2014 Bilateral inter-governmental procurement agreement bypassing standard multi-vendor competitive tendering.",
+    "prediction": "Government-to-Government \u2014 Bilateral inter-governmental agreement for joint acquisition between two armed forces."
+  },
+  {
+    "id": "TEST_036",
+    "task": "task1_acronym",
+    "target": "Department of Military Affairs \u2014 Department headed by the Chief of Defence Staff handling tri-service integration and military affairs.",
+    "prediction": "Department of Military Affairs \u2014 Department headed by the Chief of Defence Staff handling all military affairs and strategic defence policies."
+  },
+  {
+    "id": "TEST_037",
+    "task": "task1_acronym",
+    "target": "Expression of Interest \u2014 Formal invitation to Indian industry partners to participate in indigenous development programs such as Make-I or Make-II.",
+    "prediction": "Acceptance of Indemnity \u2014 Formal agreement between the Indian Armed Forces and the Government to pay indemnity for losses sustained by any unit during hostilities."
+  },
+  {
+    "id": "TEST_038",
+    "task": "task1_acronym",
+    "target": "Qualitative Requirements \u2014 Technical and operational performance parameters specified by the Services for equipment procurement.",
+    "prediction": "Qualitative Requirements \u2014 Technical and operational performance parameters specified by the Armed Forces for equipment procurement."
+  },
+  {
+    "id": "TEST_039",
+    "task": "task1_acronym",
+    "target": "Field Evaluation Trials \u2014 Physical user trials conducted by the Armed Forces to validate equipment performance under operational conditions.",
+    "prediction": "Field Evaluation Test \u2014 Preliminary operational assessment conducted by the Armed Forces to validate equipment suitability before formal operational training."
+  },
+  {
+    "id": "TEST_040",
+    "task": "task1_acronym",
+    "target": "Inter-Governmental Agreement \u2014 Formal treaty-level agreement signed between India and a foreign government for strategic defence procurement.",
+    "prediction": "Integrity Guarantees \u2014 Assurance that all financial transactions conform to procurement guidelines and ethical standards."
+  },
+  {
+    "id": "TEST_041",
+    "task": "task1_acronym",
+    "target": "Integrity Pact Bank Guarantee \u2014 Financial security submitted by bidders to ensure compliance with ethical anti-corruption norms.",
+    "prediction": "Integrity Pact Bank Guarantee \u2014 Financial guarantee backed by bank deposits ensuring compliance with procurement benchmarks."
+  },
+  {
+    "id": "TEST_042",
+    "task": "task1_acronym",
+    "target": "Contract Negotiation Committee \u2014 Empowered committee that negotiates price, delivery schedule, and contractual terms with the L1 vendor.",
+    "prediction": "Contract Negotiation Committee \u2014 Decision-making body between the Ministry of Defence and private industry on whether to enter into a contract."
+  },
+  {
+    "id": "TEST_043",
+    "task": "task1_acronym",
+    "target": "Proprietary Article Certificate \u2014 Certification justifying single-vendor procurement when an item is manufactured exclusively by one OEM.",
+    "prediction": "Proprietary Article Certificate \u2014 Certification granted by the Ministry of Defence to indigenous manufacturers for production of restricted capital equipment under DAP 2020."
+  },
+  {
+    "id": "TEST_044",
+    "task": "task1_acronym",
+    "target": "Field Evaluation Trials \u2014 Physical user trials conducted by the Armed Forces to validate equipment performance under operational conditions.",
+    "prediction": "Field Evaluation Test \u2014 Physical performance test conducted by the Army to validate equipment suitability for field deployment."
+  },
+  {
+    "id": "TEST_045",
+    "task": "task1_acronym",
+    "target": "Bharat Dynamics Limited \u2014 Defence PSU specialising in the manufacture of guided missile systems and underwater weapons.",
+    "prediction": "Bharat Dynamics Limited \u2014 Defence PSU specialising in the design, development, and manufacturing of artillery systems."
+  },
+  {
+    "id": "TEST_046",
+    "task": "task1_acronym",
+    "target": "Request for Information \u2014 Initial market survey notice issued to vendors to assess available technologies and capabilities before tender framing.",
+    "prediction": "Request for Information \u2014 Formal invitation to tender directly from the armed forces requesting detailed documentation from vendors."
+  },
+  {
+    "id": "TEST_047",
+    "task": "task1_acronym",
+    "target": "Indigenous Content \u2014 Percentage of total contract value accounted for by Indian manufacturing, materials, and services.",
+    "prediction": "Indigenous Content \u2014 Percentage of total contract value attributable to indigenous manufacturing or technology."
+  },
+  {
+    "id": "TEST_048",
+    "task": "task1_acronym",
+    "target": "Preliminary Staff Qualitative Requirements \u2014 Initial draft operational parameters framed before issuing a Request for Information.",
+    "prediction": "Performance Security Qualitative \u2014 Operational reliability verified through on-site observation and interviews by operational staff."
+  },
+  {
+    "id": "TEST_049",
+    "task": "task1_acronym",
+    "target": "Defence Procurement Procedure \u2014 Predecessor policy framework to DAP 2020 regulating capital defence acquisitions.",
+    "prediction": "Defence Procurement Procedure \u2014 Strict guidelines governing capital acquisitions under the Armed Forces Acquisition Council."
+  },
+  {
+    "id": "TEST_050",
+    "task": "task1_acronym",
+    "target": "Directorate General of Aeronautical Quality Assurance \u2014 Regulatory authority responsible for quality assurance of military aircraft and airborne stores.",
+    "prediction": "Defence Guarantees and Quality Assurance Authority \u2014 Regulatory body that validates manufacturing processes and certifies quality levels for capital defence equipment."
+  },
+  {
+    "id": "TEST_051",
+    "task": "task2_summary",
+    "target": "Captain Shiva Chauhan will be the first woman officer to be operationally deployed at the Siachen glacier \u2013 the world\u2019s highest battlefield. This elite corps was raised in September 1999 in the wake of the Kargil war. The special arrangements coud pave the way for additional deployments of female officers to the battlefield that has long been dominated by males. Soldiers progressively make their way through Camp 1, Camp 2, Camp 3 and Camp 4 before reaching the final location \u2013 Siachen.",
+    "prediction": "Captain Shiva Chauhan will be the first woman officer to be operationally deployed at the Siachen glacier \u2013 the world\u2019s highest battlefield \u2013 the official Twitter account of the Fire and Fury Corps of the Indian Army tweeted: Breaking the Glass Ceiling\u201d on the microblogging platform. The print reported that Captain Chauhan could be on the path to be a Lieutenant as she has got a field ranking which is always one rank higher. The print quoted sources who said that Chauhan could be on the path to be a Lieutenant as she has"
+  },
+  {
+    "id": "TEST_052",
+    "task": "task2_summary",
+    "target": "The tion\u2019s chief political executive, rendra Modi, is a corporate leader of sorts in the political universe. She ordered the Indian Army, then led by the legendary Sam Manekshaw, to \u2018bleed the marauding West Pakistani military by a million cuts\u2019 if one may say so. Doordarshan happened to us a year later, and by then Rajiv Gandhi was in full swing, especially when he roped in innovation czar Sam Pitroda to revolutionize the telecom sector. Mr Mo, just the much-needed difference factor we are in dire need of.",
+    "prediction": "The tion\u2019s chief political executive, rendra Modi, is a corporate leader of sorts in the political universe. And that speaks for itself. But her detractors? Well, they called her foolhardy! They said she was out to arrest the scent rise of private players \u2013 corporates who would have otherwise revolutionized a young independent tion. And that speaks for itself. And that speaks for itself. And that speaks for itself."
+  },
+  {
+    "id": "TEST_053",
+    "task": "task2_summary",
+    "target": "Situated in 19\ufffd34' north latitude and 74\ufffd16' east longitude at the meeting of the Mahalungi and the Pravara, Sangamner is a municipal town and head-quarters of the taluka bearing the same name. 4,47,750, of which the receipts from the municipal taxes were to the tune of Rs. There are nineteen temples, ten dargahs and two churches in the town. He was held in great veneration by all classes of people in Maharashtra except the hill-tribes, and pilgrims flocked from great distances and by the most toilsome paths to fall at the feet of the dev Mamlatdar.",
+    "prediction": "Situated in 19\ufffd34' north latitude and 74\ufffd16' east longitude at the meeting of the Mahalungi and the Pravara, Sangamner is a municipal town and head-quarters of the taluka bearing the same name. The total receipts of the Sangamner municipality during the year 1961-62 amounted to Rs. 4,47,750, of which the receipts from the municipal taxes were to the tune of Rs. 3,06,"
+  },
+  {
+    "id": "TEST_054",
+    "task": "task2_summary",
+    "target": "On Wall Street, the main US stock indexes lost momentum in overnight trade as investors digested a report that an experimental antiviral drug for the coronavirus flopped in its first randomized clinical trial. A separate report says the government has decided to suspend insolvency and bankruptcy proceedings for at least six months owing to challenges businesses are facing due to the Covid-19 pandemic. 50 crore for the Q4 while consolidated revenue came in at Rs 3,624 crore. According to reports, Axis Bank, NALCO and BEL would benefit the most from the move while SBI, GAIL and Powergrid Corporation could witness the maximum outflows.",
+    "prediction": "Global markets are flat to lower this morning. The Confederation of Indian Industry has painted a grim picture for the Indian economy's future due to the pandemic and said that India's GDP growth will remain between -0. 9 per cent and 1. 5 per cent in FY21. The Bharat 22 ETF scheme has been rebalanced in accordance with its underlying index and will be effective from April 27. The government has announced a new scheme to provide financial assistance to small and medium enterprises (SMEs)"
+  },
+  {
+    "id": "TEST_055",
+    "task": "task2_summary",
+    "target": "Actor Amit Sadh is all set to kickstart 2021 by playing Kargil war hero Major Deependra Singh Senger in web series Jeet Ki Zid, which begins streaming on ZEE5 from January 22. How they slug it out together, and how they don\u2019t give up on each other. When you play characters like Deep Singh Senger, Jaya and Colonel Chowdhary, you have to have mutual respect which we had. It is also about how other people get involved in his life post Kargil war, and how he struggles in a society which has zero awareness about differently-abled.",
+    "prediction": "In this exclusive chat with indianexpress. com, Sadh talks about Jeet Ki Zid, playing a real-life character, donning the uniform and more. How was it working with Amrita Puri and Sushant Singh? When you play characters like Deep Singh Senger, Jaya and Colonel Chowdhary, you have to have mutual respect which we had. I had different experiences with both of them. How did you prepare yourself psychologically? I grew up in a military environment. I went to La Martiniere. That\u2019s"
+  },
+  {
+    "id": "TEST_056",
+    "task": "task2_summary",
+    "target": "The appearance of this car brand is the most important part of the history of the country. All cars amaze with their condition, as if they just left the assembly line: stylish, well-groomed, timeless. - Trucks \"Volvo\" occupy most of the museum, among them many winners of international rallies. The museum works: Tuesday-Friday from 10:00 to 17:00; Saturday - Sunday from 11:00 to 16:00.",
+    "prediction": "One of the symbols of Sweden is the company \"Volvo\". The museum impresses the visitors: - Model Jacob - Volvo PV4 , the legendary car with a closed body. - The aerospace part of the exposition is represented by the \"Volvo\" aircraft. - The exhibition of the \"Volvo\" company is located in the main hall of the museum. - The exhibition of the \"Volvo\" company is located in the main hall of the museum. - The exhibition of the \"Volvo\" company is located in the main hall of"
+  },
+  {
+    "id": "TEST_057",
+    "task": "task2_summary",
+    "target": "The internet transformed the way we get our dopamine fix by bombarding us with constant notifications that cater to our need for validation. Founded in 2018 by orthodontists, Arpi Mehta Shah, Pravin Shetty, Manjul Jain and Anirudh Kal, MakeO is a digital-first clinical cosmetic makeover platform which gives customers access to dental, skin and hair treatment solutions. Tata Motors on Thursday said it has partnered with HDFC Bank to provide digital financing solutions for its commercial vehicle customers. The tool, built in collaboration with PRe Sustainability, is based on open-source technologies and a cloud-agnostic architecture so it can be easily deployed across different cloud platforms, the IT major said in a statement.",
+    "prediction": "The internet transformed the way we get our dopamine fix by bombarding us with constant notifications that cater to our need for validation. The ED has confirmed that it has identified two individuals who have been arrested on suspicion of money laundering. The Enforcement Directorate (ED) concluded its searches on Saturday in a money laundering investigation related to the alleged diversion of funds exceeding Rs 2,000 crore from Religare Finvest Limited (RFL). The ED has confirmed that it has identified two individuals who have been arrested on suspicion of money laundering."
+  },
+  {
+    "id": "TEST_058",
+    "task": "task2_summary",
+    "target": "Society has learned to circumvent realities of urban transportation like clogged roads, outrageous car maintenance charges and steep parking tickets by hailing the online taxi revolution. Little wonder then that the company is bullishly looking to expand its fleet size, which, according to the same ET report mentioned above, is likely to hit 2,50,000 by next year. Its Ola Sainik program has absorbed hundreds of retired defence personnel into its fold as drivers and according to an Ola spokesperson, the company reportedly plans to recruit 1,00,000 ex-servicemen in the next three years. From a $7.6 million Series-A funding in April 2011, Ola has raised a massive $404 million in 2017 alone.",
+    "prediction": "Society has learned to circumvent realities of urban transportation like clogged roads, outrageous car maintenance charges and steep parking tickets by hailing the online taxi revolution. The company has also been expanding its services to include ride-sharing apps Uber and Lyft. It has also been expanding its services to include ride-sharing apps Uber and Lyft. In fact, as per an earlier ET report, its valuation was marked up by as much as 12% by one of the world's largest asset management company, Vanguard World Fund."
+  },
+  {
+    "id": "TEST_059",
+    "task": "task2_summary",
+    "target": "Buoyed by the win in the Dhamnagar bypoll on November 6, the BJP is also leaving no stone unturned to wrest the rural constituency from the party led by Chief Minister Naveen Patnaik. The party cannot afford another defeat before the 2024 general elections,\u201d a senior BJD leader told PTI. Locals this time are determined to vote against the BJD for underdevelopment,\u201d said the BJP candidate, a member of the Gandhamardan Surakshya Yuva, a local organisation. All three major parties have been trying hard to woo these migrant workers, promising them schemes so that they can get livelihood opportunities in their native places.",
+    "prediction": "Bargarh: After the BJD tasted its first \u201cbypoll defeat\u201d since 2009 earlier this month, the December 5 by-election to the Padampur assembly seat in Odisha has become a prestige issue for the ruling party which is going all out to retain the constituency. The Congress is also optimistic to turn the tables this time and attacking both the saffron party and the BJD over farmers\u2019 issues. The BJD\u2019s candidate, Rajesh Kumar, is expected to win the by-election."
+  },
+  {
+    "id": "TEST_060",
+    "task": "task2_summary",
+    "target": "Street vendors in India can be as customer savvy as any famous marketing guru. Around that time I was conducting an executive training program for a corporate client on the customer handling process at the point of purchase of high value products. The job market is still open for people from reputed Indian institutions,but what they can deliver is not questioned,its the degree that matters. Actually,if you listen to his procurement process youll be even more surprised on how he manages his inventory cost.",
+    "prediction": "Street vendors in India can be as customer savvy as any famous marketing guru. They are not only skilled but also very patient. They are not only skilled but also very patient. They are not only skilled but also very patient. They are not only skilled but also very patient."
+  },
+  {
+    "id": "TEST_061",
+    "task": "task2_summary",
+    "target": "If India had to name its most revered ambassador of tennis, it surely has to be the man that made the Champions Tennis League possible: Mr Vijay Amritraj. And he achieved the seemingly impossible: he triumphed over the legendary likes of Bjorn Borg, Jimmy Connors, Ivan Lendl, John McEnroe and John Newcombe. He also set up his charitable foundation, the Vijay Amritraj Foundation, in 2006. At the heart of the league, and Amritraj\u2019s intentions, was promotion of the sport at a grass-root level.",
+    "prediction": "If India had to name its most revered ambassador of tennis, it surely has to be the man that made the Champions Tennis League possible:\u00e2? ? Amritraj, 60, spotlighted India on the international tennis stage in his heyday. He also travelled to Sri Lanka, to see a camp set up for internally displaced people outside of Colombo. His success story is one of the reasons why he is India\u2019s hero of the sport."
+  },
+  {
+    "id": "TEST_062",
+    "task": "task2_summary",
+    "target": "Nick Jonas FaceTiming with his 'beautiful wife' Priyanka Chopra before taking to the stage is pure goals! The ladies even sported official Happiness Tour merchandise with the brothers' faces plastered on it and it was a statement! Even PeeCee most presumably went 'aww' too and commented saying, 'Hubs ??.' Earlier, on Priyanka's birthday Nick had posted unseen pictures of his darling wife and had penned, \"Light of my world. Stay tuned to BollywoodLife for the latest scoops and updates from Bollywood, Hollywood, South, TV and Web-Series.",
+    "prediction": "Nick Jonas FaceTiming with his 'beautiful wife' Priyanka Chopra before taking to the stage is pure goals! It is situated in the prime location of Beverly Hills Post Office neighbourhood and the 4,129 square feet lavish abode comes with five bedrooms and four bathrooms. But Priyanka and Nick are now eyeing to move into a luxurious mansion with a budget of a whopping $20 million. It is situated in the prime location of Beverly Hills Post Office neighbourhood and the 4,129 square feet lavish ab"
+  },
+  {
+    "id": "TEST_063",
+    "task": "task2_summary",
+    "target": "ON DECEMBER 26, 2002, an \"Agreement between the Government of India and the United States of America regarding the Surrender of Persons to International Tribunals\" was signed. \" (3) \"The ICC asserts jurisdiction over citizens of states that have not ratified the treaty. If the requested state is a party to the Statute, its obligation to comply with the Court's request for surrender is likely to be stronger (Articles 89 and 90 of the Statute). It is all the more deplorable, because the treaty was never put to public debate.",
+    "prediction": "On DECEMBER 26, 2002, an \"Agreement between the Government of India and the United States of America regarding the Surrender of Persons to International Tribunals\" was signed. The U. S. has already signed such agreements with at least 14 other countries, but India is a significant `catch' as most of the U. S. ' other partners are small countries or closely identified as its allies. The External Affairs Ministry spokesperson, on December 26, 2002,"
+  },
+  {
+    "id": "TEST_064",
+    "task": "task2_summary",
+    "target": "He has not been named as peace interlocutor for the Naga talks officially; but, for all practical purposes, he is the one. For a long time, the NSCN(IM) dominated the Naga insurgency scenario and the group also committed themselves to greater Nagaland \u2014 encompassing the three neighbouring States and also parts of Myanmar. Sources in the government say by replacing Ravi, the Centre has tried to give a clear message to the NSCN(IM) to give up its twin demands of Flag and a separate Constitution. That could well turn out to be similar to the Afghanistan fiasco \u2014 only the scale would be different.",
+    "prediction": "It is going to be a crucial week for Nagaland. The Centre has moved Nagaland Governor R. N. Ravi to Tamil Nadu in the same gubernatorial position. The Real trouble is in Manipur, where the hilly region in and around Ukhrul district is actually the home district of Tangkhul Nagas. The Real trouble is in Manipur, where the hilly region in and around Ukhrul district is actually the home district of Tangkhul Nagas. The Real trouble is in Manipur, where the h"
+  },
+  {
+    "id": "TEST_065",
+    "task": "task2_summary",
+    "target": "The current geopolitical situation necessitates the Indian Air Force to prepare for intense and small duration operations at a short notice, Chief of Air Staff Air Chief Marshal VR Chaudhari said on Thursday. \"A focused action plan needs to be developed for indigenisation of all critical components in order to achieve the nation's mandate of 'Atma-Nirbharata' (self-reliance),\" he said. We must also review our procurement strategies in order to reduce lead time for supplies and preempt problems of supply chain obsolescence,\" the IAF Chief said. (This story has not been edited by News18 staff and is published from a syndicated news agency feed - PTI)",
+    "prediction": "The current geopolitical situation necessitates the Indian Air Force to prepare for intense and small duration operations at a short notice, Chief of Air Staff Air Chief Marshal VR Chaudhari said on Thursday. To address issues like availability of spares, I feel we need to re-evaluate demand forecasting methods and stocking philosophies. The way forward will be to have serviceability linked inventory management system. \"We must also review our procurement strategies in order to reduce lead time for supplies and preempt problems of supply chain obsolescence,\" he said."
+  },
+  {
+    "id": "TEST_066",
+    "task": "task2_summary",
+    "target": "External Affairs Minister Sushma Swaraj left a meeting of the SAARC (South Asian Association for Regional Cooperation) foreign ministers early, which was attended by her Pakistani counterpart Shah Mehmood Qureshi. Qureshi said he saw that there was this thinking in the meeting that \"if we have to achieve something from this forum we have to move forward\". India had boycotted the 2016 SAARC summit citing Islamabad's unrelenting support to terrorist activities in India and and after Pakistan-based terrorists attacked an Indian Army base in Uri in Jammu and Kashmir. The last SAARC Summit in 2014 was held in Kathmandu, which was attended by Prime Minister Narendra Modi.",
+    "prediction": "External Affairs Minister Sushma Swaraj left a meeting of the SAARC (South Asian Association for Regional Cooperation) foreign ministers early, which was attended by her Pakistani counterpart Shah Mehmood Qureshi amid fresh chill in bilateral ties. \"I can't speak for them but I can deduce from their body language disappointment because if you do not move and if you do not sit and convene meetings how do you move on. You are talking of SAFTA (South Asian Free Trade Area), you are talking of regional trade, how do"
+  },
+  {
+    "id": "TEST_067",
+    "task": "task2_summary",
+    "target": "NAIROBI, Kenya, Jul 23 \u2013 The Independent Electoral and Boundaries Commission (IEBC) has defended rejection of the bid by 4G Identity Solutions to supply Biometric Voter Registration equipment. In the din of complying with the requirements of the Public Procurement and Disposal Act, someone may conclude that there is some protraction and gridlock within the commission. Hassan told politicians expressing fears on the process their worries were \u2018misplaced\u2019 and assured and that the integrity of the process will be preserved. He intimated that the commission will on Tuesday announce the dates for by-elections in Kajiado North, Ndhiwa and Kangema after writs were issued last Friday.",
+    "prediction": "The Independent Electoral and Boundaries Commission (IEBC) has defended rejection of the bid by 4G Identity Solutions to supply Biometric Voter Registration equipment. Hassan said the IEBC will act expeditiously and within the procurement rules to complete tender matters as it seeks to deliver a free and fair election. Hassan said the commission is in a battle against time to acquire the voter registration kits but not out of time as yet in line with the timelines. The IEBC chairman said that the commission is in a battle against time to acquire the voter registration kits"
+  },
+  {
+    "id": "TEST_068",
+    "task": "task2_summary",
+    "target": "Sinha, the founding Dean of Indian School of Business, is among the founders and trustees of Ashoka University. Sources said that engagement is for around two years and payment is on the basis of participation of officials. Records show that RITES informed the Railway Board that the decision to engage 9dot9 was arrived at after competitive bidding and due diligence. Railways carved out the NRTI from the existing infrastructure in the sprawling campus of National Academy of Indian Railways in Vadodara.",
+    "prediction": "Despite red flags raised by officials of potential conflict of interest and propriety, contracts worth Rs 6 crore were given to firms promoted by educationist Pramath Raj Sinha by the \u201cRailway University\u201d even as Sinha is a member of the Board of Management of the same university run by Indian Railways. The GFR says that the contractor shall not have any direct financial interest in the subject matter of the consultancy contract."
+  },
+  {
+    "id": "TEST_069",
+    "task": "task2_summary",
+    "target": "As the land is required for meetings Defence requirements, it would not be possible to release the land to Barrackpore Municipality. THE MINISTER OF STATE IN THE DEPARTMENT OF EDUCATION IN THE MINISTRY OF HUMAN RESOURCE DEVELOPMENT (SHRI MUHI RAM SAIKIA): (a) and (b). There is a major World Bank assisted project with a total cost of Rs. The overall progress under the Project has been commended by the various World Bank Mission.",
+    "prediction": "AGRAHAYANA 25. 1918 (b) if so, whether several Members of Parliament have also represented this case to the Government; (c) if so, the reasons for the delay to hand-over the land to the Barrackpore Municipality: (d) whether the Government propose to issue necessary instructions to the Eastern Command to hand over this land to the above Municipality; and (e) if so, by when and if not, the reasons therefor? The Ministry of Human Resource Development has"
+  },
+  {
+    "id": "TEST_070",
+    "task": "task2_summary",
+    "target": "Total 669,000 applications have been received this year for the exam, HT has learnt. \u201cThe last (exam) was the first attempt, so there was a lot of excitement. On January 18 this year, the top court asked the government to explain the rationale behind restricting the intake of women cadets in the upcoming session of the NDA to 19 \u2013 the same as last year. This year\u2019s NDA exam is slated to be held on April 10.",
+    "prediction": "Total 669,000 applications have been received this year for the exam, HT has learnt. The headcount of women in the military has increased almost three-fold over the last six years, with more avenues being opened to them at a steady pace. Women served in the armed forces since 1947, but their participation in the service has been limited until now."
+  },
+  {
+    "id": "TEST_071",
+    "task": "task2_summary",
+    "target": "5 per cent and with the agriculture GDP (GDPA) growth at 2. Sitharaman has already announced an investment package for infrastructure of about Rs 102 lakh crore over the next five years, which implies more than doubling the growth in infra-investments from its current levels. Even if the government decides to liquidate half of it, it can garner Rs 50,000 crore to finance at least half of its infrastructure projects. This article first appeared in the print edition on January 6, 2020 under the title \u2018Lifting growth, containing inflation\u2019.",
+    "prediction": "With GDP growth rate plummeting to 4. 5 per cent and with the agriculture GDP (GDPA) growth at 2. 1 per cent in the second quarter of this fiscal year, everyone concerned with the economy is anxious. The Prime Minister and the finance minister should take a look at the massive inefficiency in the grain management system under the National Food Security Act (NFSA) to find the required resources. The FCI had pending bills of Rs 1. 86 lakh crore that have not been cleared by the government"
+  },
+  {
+    "id": "TEST_072",
+    "task": "task2_summary",
+    "target": "LAHORE: An anti-corruption court sent former chief minister Parvez Elahi to jail for 14 days on judicial remand on Sunday in a case of making illegal recruitments in the Punjab Assembly. Expressing a lack of confidence in the presiding judge at the outset of the hearing, an ACE official had requested him not to hear the case. He told the media outside the court that then-deputy speaker Dost Mohammad Mazari was also present during the interviews (and knew certain candidates who could not perform well in the interviews but were selected for appointments).",
+    "prediction": "An anti-corruption court sent former chief minister Parvez Elahi to jail for 14 days on judicial remand on Sunday in a case of making illegal recruitments in the Punjab Assembly. The ACE had sought his 14-day physical remand to \u201crecover bribery worth Rs15 million which the accused had taken as the Punjab Assembly speaker for [making] out-of-merit appointments on grade-17 posts\u201d. The ACE DG Sohail Zafar Chattha said they would challenge both the Lahore and Gujranw"
+  },
+  {
+    "id": "TEST_073",
+    "task": "task2_summary",
+    "target": "Recently, an investigative website revealed in an expos\u00e9 that a former prime minister, senior BJP leaders and leaders from other parties were responsible for instigating the Ranvir Sena in Bihar. That this does not seem to affect the popularity of the channel speaks of the dangerous crisis of our times. Even when such stories are covered, it is on the easily targetable, lower-rung tycoons who are in focus. Nissim Mannathukkaren is Chair, Department of International Development Studies, Dalhousie University, Canada.",
+    "prediction": "Recently, an investigative website revealed in an expos\u00e9 that a former prime minister, senior BJP leaders and leaders from other parties were responsible for instigating the Ranvir Sena in Bihar. The witch-hunt of JNU\u2019s Umar Khalid by news channels even before the court\u2019s verdict in the sedition case is exactly in the same domain. The demonetisation of 500 and 1000 rupee notes in 2013 was a clear example of how the government has used the power of the state"
+  },
+  {
+    "id": "TEST_074",
+    "task": "task2_summary",
+    "target": "1 Hidi nal lelo lim kon, atuli-atuil Yahudi man le tao dais nol Paulus sas, maas lius se kota Kaisareas. Un niam, mee-baah deng partei agama, man muid atuli mes deng Nasaret, man kaim noken noan \u2018partei Nasarani\u2019. 15 Auk nahlae se Ama Lamtua Allah, banansila el atuil man in labang nol auk mo nia ngias kon. *24:8 In dula mo kurung dalen nia, muik ne Buk Niu dais Yunanin man blaan dui ngas lo.",
+    "prediction": "le tao dais nol Paulus. Un nialo, le kohe-kanas se Um in Kohe-kanas Tene ka, le kohe-kanas se Um in Kohe-kanas Tene ka. 12 Mo nang le leol hngul hai, le kohe-kanas se Um in Kohe-kanas Tene ka. Un nialo, le kohe-kanas se Um in Kohe-kanas Tene ka. Un nialo"
+  },
+  {
+    "id": "TEST_075",
+    "task": "task2_summary",
+    "target": "Income tax benefits for NPS: You can claim tax deductions against NPS under three sections of the Income-tax Act, 1961 in India: Sections 80CCD (1), 80CCD (1B), and 80CCD (2) under the old income tax regime. Initial claims for state unemployment benefits dropped 18,000 to a seasonally adjusted 202,000 for the week ended December 30. Amazon has made changes to its Prime Lite membership plan, including a reduction in price from Rs 999 to Rs 799. Consumers are now prioritizing individual and family health and well-being, leading to a surge in demand for health insurance.",
+    "prediction": "Income tax benefits for NPS: You can claim tax deductions against NPS under three sections of the Income-tax Act, 1961 in India: Sections 80CCD (1), 80CCD (1B), and 80CCD (2) under the old income tax regime. The number of Americans filing new unemployment benefits claims fell more than expected last week, indicating tight labor market conditions. The Congress has assigned one minister each to 28 constituencies to organize the cadre to take on the BJP"
+  },
+  {
+    "id": "TEST_076",
+    "task": "task2_summary",
+    "target": "The US Army wants to develop fully autonomous weapons systems, but its initiatives to take humans out of the loop have been met with push-back from lawmakers and the general public. So how do we put AI hardware and architecture but do proper policy? The various groups, experts, and concerned journalists raising the red flag on autonomous weaponry are talking about machines developed with the ability to \u201cchoose\u201d to kill a person without any human input. We reached out to the Army public affairs office for more information but didn\u2019t receive an immediate response.",
+    "prediction": "The US Army wants to develop fully autonomous weapons systems, but its initiatives to take humans out of the loop have been met with push-back from lawmakers and the general public. The point being: the US public (generally speaking) and most lawmakers have never had a problem with automated defense systems. The Army\u2019s goal is to make sure that all of these systems are designed to protect us from the things that come our way."
+  },
+  {
+    "id": "TEST_077",
+    "task": "task2_summary",
+    "target": "India on Monday asked Pakistan to give up the dream of snatching Jammu and Kashmir, saying all it had received in response to unprecedented peace overtures were a string of terror strikes and the export of cross-border terrorism. Let me state unequivocally that Jammu and Kashmir is an integral part of India and will always remain so,\u201d she said. This has prevented nations from agreeing on \u201cnorms to punish and extradite terrorists\u201d and there is need to act with \u201cfresh urgency to adopt this convention\u201d.",
+    "prediction": "Addressing the 71st session of the United Nations General Assembly in New York on Monday, Union external affairs minister Sushma Swaraj said recent terror attacks and the ongoing conflicts in Syria and Iraq were an indication that the world was failing in the fight against terrorism. India on Monday asked Pakistan to give up the dream of snatching Jammu and Kashmir, saying all it had received in response to unprecedented peace overtures were a string of terror strikes and the export of cross-border terrorism. India on Monday asked Pakistan to give up the dream"
+  },
+  {
+    "id": "TEST_078",
+    "task": "task2_summary",
+    "target": "The COVID-19 pandemic has led to global concerns on the state of agriculture and food security. There is always an element of uncertainty on how prices will behave if both demand and supply fall together. According to media reports, tomato growers in Maharashtra were receiving only Rs. It is unclear who is benefiting, but farmers, workers and the poor are at their wits\u2019 end.",
+    "prediction": "The COVID-19 pandemic has led to global concerns on the state of agriculture and food security. The major reasons identified are panic buying by households, e. g. , by the Chinese government, and the need to ensure food security for the population. The FAO considers this \u201ccomfortable\u201d. The major reasons identified are panic buying by households, e. g. , by the Chinese government, and the need to ensure food security for the population. The major reasons identified are panic buying by households, e. g. , by the Chinese government"
+  },
+  {
+    "id": "TEST_079",
+    "task": "task2_summary",
+    "target": "Written Answers pattern for Coastal Policing, expedite procurement of patrol boats and take measures for training and recruitment of staff. THE MINISTER OF STATE IN THE DEPARTMENT OF INDUSTRIAL POLICY AND PROMOTION, MINISTRY OF COMMERCE AND INDUSTRY (SHRI ASHWANI KUMAR): (a) No written complaint has been received by the Patent Office. Development of digitised patent database in simple, accessible and user-friendly format is a part of the on-going modemisation of the Intellectual Property Offices. Geological Survey of India (GSI) has estimated resources of Gold and Copper deposits in Dhani Basri area of Dausa (Dansa) District, Rajasthan.",
+    "prediction": "Written Answers pattern for Coastal Policing, expedite procurement of patrol boats and take measures for training and recruitment of staff. (d) to (f) The Coastal Security Scheme provides for setting up of 73 Coastal Police Stations along the coastline of the country taking into consideration factors like vulnerability, existing arrangements and availability of jetty facilities. The minor ports are under the purview of State Government, who will take appropriate measures as per their security assessment. The Ministry of Home Affairs has also issued guidelines for the maintenance of law and order in coastal areas"
+  },
+  {
+    "id": "TEST_080",
+    "task": "task2_summary",
+    "target": "Press Conference by Union Minister of Jal Shakti Shri Gajendra Singh Shekhawat at BJP HQ. He was, is and will always be in my heart to heal it whenever it gets hurt. The most honest and growing national news channel that covers the latest trending Hindi news, Hindi Bulletin, in-depth coverage of news stories, the Indian film industry, and the latest Bollywood updates. Check out Sportswallah official website: Can the likes of Manchester City, Juventus, Barcelona, Bayern Munich and Paris Saint Germain retain their respective European league crowns this season?",
+    "prediction": "Subscribe Now - http://bit.ly/2ofH4S4 Stay Updated! ???? Attend our video training workshops to know this science of Nature Cure fully and get rid of all your diseases in a natural way without taking any medicines : ???? Attend our Sunday free Live training session held on each Sunday. Navtej Tv National News Channel. Navtej Tv a broadcasting company and one of the leading news channels in Rajasthan. Navtej Tv India's premier news channel with live news, exclusive interviews, and behind-the-scenes content."
+  },
+  {
+    "id": "TEST_081",
+    "task": "task2_summary",
+    "target": "India and the US have signed an in-principle agreement for sharing military logistics. Logistical support with regard to weapons facilities would involve non-offensive military equipment. - It should be taken care that the degree of autonomy in deciding what situation the agreement will apply is not lost. The fundamental question is whether India possesses the political will to forge a closer relationship with the US, and at the same time have all its options open for any eventuality.",
+    "prediction": "India and the US have signed an in-principle agreement for sharing military logistics. - The LSA would require both countries to provide their bases, fuel and other kinds of logistics support to each others\u2019 fighter jets and naval warships. - The absence of appropriate logistics support mechanism between the two countries would hamper such capabilities to effectively deal with the security challenges during emergency situations. - The LSA would be particularly beneficial at the time of disaster relief operations like the one India undertook in the wake of the Asian Tsunami in 2004"
+  },
+  {
+    "id": "TEST_082",
+    "task": "task2_summary",
+    "target": "(al-\u02beA\u1e25z\u0101b 33:40) Muhammad itu bukanlah bapak dari seseorang di antara kamu, tetapi dia adalah utusan Allah dan penutup para nabi. Nabi Muhammad saw itu adalah bapak dari kaum Muslimin dalam segi kehormatan dan kasih sayang sebagaimana setiap rasul pun adalah bapak dari seluruh umatnya. mempunyai tiga orang putra dari Siti Khadijah r.a., yaitu Al-Qasim, At-Tayyib, dan At-Tahir yang semuanya meninggal dunia ketika masih kecil. Menjadi tugas Muhammad untuk mengemban misi kerasulannya sebagaimana diperintahkan oleh Allah tanpa merasa takut pada siapa pun.",
+    "prediction": "adijah, yaitu Yusuf, Ali, dan Fatima. Setiap anak laki-laki Nabi saw berlaku kerajaan di mana mereka membawa kepadatan dan kemampuan mereka kepada Nabi. Namun, Nabi saw tidak memiliki kemampuan atau kemampuan untuk memperoleh kehidupan yang baik. Namun, Nabi saw telah memberikan kehidupan yang baik kepada semua orang, termasuk dirinya. Nabi saw telah memberikan kehidup"
+  },
+  {
+    "id": "TEST_083",
+    "task": "task2_summary",
+    "target": "\u0642\u064e\u062f\u0652 \u062e\u064e\u0644\u064e\u062a\u0652 \u0645\u0650\u0646\u0652 \u0642\u064e\u0628\u0652\u0644\u0650\u0643\u064f\u0645\u0652 \u0633\u064f\u0646\u064e\u0646\u064c\u06d9 \u0641\u064e\u0633\u0650\u064a\u0652\u0631\u064f\u0648\u0652\u0627 \u0641\u0650\u0649 \u0627\u0644\u0652\u0627\u064e\u0631\u0652\u0636\u0650 \u0641\u064e\u0627\u0646\u0652\u0638\u064f\u0631\u064f\u0648\u0652\u0627 \u0643\u064e\u064a\u0652\u0641\u064e \u0643\u064e\u0627\u0646\u064e \u0639\u064e\u0627\u0642\u0650\u0628\u064e\u0629\u064f \u0627\u0644\u0652\u0645\u064f\u0643\u064e\u0630\u0651\u0650\u0628\u0650\u064a\u0652\u0646\u064e ( \u0622\u0644 \u0639\u0645\u0631\u0627\u0646: \u0661\u0663\u0667 ) Qad Khalat Min Qablikum Sunanun Fas\u012br\u016b F\u012b Al-'Ar\u0111i F\u0101n\u017eurw Kayfa K\u0101na `\u0100qibatu Al-Mukadhdhib\u012bna. Mengenai kejadian-kejadian yang penting dan sikap orang-orang kafir terhadap orang-orang mukmin yang berakhir dengan kemenangan orang-orang mukmin, berkat keimanan dan kesabaran dalam menghadapi segala macam bahaya dan rintangan untuk mempertahankan dan menegakkan kebenaran. Ayat 137 ini menyuruh kita menyelidiki dan memperhatikan sebab-sebab diturunkannya azab kepada orang yang mendustakan kebenaran. 5 Tafsir Quraish Shihab (Al-Misbah) Sebelum masa kalian, wahai orang-orang Mukmin, ketentuan-ketentuan Allah telah berlalu dan berlaku pada bangsa-bangsa yang mendustakan kebenaran.",
+    "prediction": "umat yang berdiri di bumi. Yang mana? Maka, kita harus bersyukur atas keberhasilan dan kegembiraan yang telah diterima oleh umat-umat yang berdiri di bumi. Yang mana? Maka, kita harus bersyukur atas keberkahan dan kebaikan yang telah diterima oleh umat-umat yang berdiri di bumi. Yang mana? Maka, kita harus bersyukur atas keberkataan dan keb"
+  },
+  {
+    "id": "TEST_084",
+    "task": "task2_summary",
+    "target": "Actress Kangana Ranaut made history by being the first woman to set ablaze Ravana's effigy at Delhi's Lav Kush Ramlila event. \"In 2019, on the basis of performance, you blessed me once again...The next five years are for unprecedented development. Speaking at India's 77th Independence Day celebrations, he cited corruption as having had a particularly significant impact on the country's capabilities and emphasised that fighting corruption in every sector was a lifelong commitment. As part of the celebrations, selfie points dedicated to different government schemes and initiatives have been installed at 12 locations, including the National War Memorial, India Gate and Vijay Chowk, it said.",
+    "prediction": "Actress Kangana Ranaut made history by being the first woman to set ablaze Ravana's effigy at Delhi's Lav Kush Ramlila event. The PM said that 15,000 Women's Self-Help Groups would be given loan and training for operating and repairing drones. \"We are going to achieve our goal through hard work,\" PM Modi said. \"I am confident that we will succeed in achieving our goal.\" \"India is not ready yet to become a world power,\" PM Modi said. \"But we are"
+  },
+  {
+    "id": "TEST_085",
+    "task": "task2_summary",
+    "target": "The Finance Minister and several State Finance Ministers have gathered in Panaji to take part in the Goods and Services Tax Council Meet. Commerce and industry minister Piyush Goyal on Friday said the announcement of the corporate tax rate cut for companies by almost 10 percentage points to 25. Enhanced surcharge will not apply to capital gains arising on sale of any securities including derivatives in the hands of foreign portfolio investors. On August 23, she withdrew enhanced surcharge levied on FPIs, vowed to make home and auto loans cheaper and allowed government departments to purchase vehicles to replace old ones.",
+    "prediction": "Prime Minister Narendra Modi has hailed his government's decision to slash corporate tax rates. The effective rate was 34. 9 per cent taking all surcharges into account, he says. The effective rate was 34. 9 per cent taking all surcharges into account, he says. The effective rate was 34. 9 per cent taking all surcharges into account, he says. The effective rate was 34. 9 per cent taking all surcharges into account, he says. The effective rate was 3"
+  },
+  {
+    "id": "TEST_086",
+    "task": "task2_summary",
+    "target": "Venezuelan president Nicolas Maduro urged his troops Saturday to be \"ready\" for potential US military action, as a limited number of opposition supporters marched on military barracks in a bid to win the armed forces' support. But Maduro has held firm, bolstered by the continued support of the powerful armed forces. In an interview with The Washington Post, Guaido appeared to admit that he had overplayed his hand with the failed military uprising, saying that \"we still need more soldiers to support it, to back the constitution. \" While the United States insists Maduro's days are numbered, experts say its options are limited and that Washington may have overestimated Guaido's strength.",
+    "prediction": "Venezuelan president Nicolas Maduro urged his troops Saturday to be \"ready\" for potential US military action, as a limited number of opposition supporters marched on military barracks in a bid to win the armed forces' support. \"We still need more soldiers to support it, to build a strong army,\" Maduro said. \"We have no choice but to fight against the enemy.\""
+  },
+  {
+    "id": "TEST_087",
+    "task": "task2_summary",
+    "target": "Patna: Poor states like Bihar are burning for the last four days due to the sudden announcement by the Narendra Modi government of the new military recruitment scheme \u2013 Agnipath. In this situation, Modi Ji brought the Agnipath scheme overnight similar to the implementation of demonetisation. \u201cThe way the protesters have attacked the houses of BJP leaders and the party\u2019s offices in different cities, only the administration of different districts is responsible for it. The Narendra Modi government should clarify the details of military training of how it could train youths in six months through the Agnipath scheme\u201d.",
+    "prediction": "Patna: Poor states like Bihar are burning for the last four days due to the sudden announcement by the Narendra Modi government of the new military recruitment scheme \u2013 Agnipath. The agitation is now taking a dangerous turn as anti-social elements are apparently actively participating in the protests to destabilise the Narendra Modi government. The youth have been prepared for the recruitment exam and are ready to fight against the government."
+  },
+  {
+    "id": "TEST_088",
+    "task": "task2_summary",
+    "target": "Road between Haflong and Silchar town is now temporarily open for smaller vehicles till it is restored permanently. Food materials have been air dropped by IAF (Indian Air Force) in interior places such as Khepre, Hajadisa and Laisong. High Frequency sets have been installed for the first time in Dima Hasao district of Assam at various sites that include police stations at Mahur, Harangajao, Maibang , Haflong SP office , DC office, Diyungmukh. On Monday several machines like excavator and tractors were engaged for clearing the approach road upto New Haflong Railway Station.",
+    "prediction": "Road between Haflong and Silchar town is now temporarily open for smaller vehicles till it is restored permanently. The officials from the National Highway Authority of India (NHAI) and the Public Works Department (PWD) are dedicatedly clearing the roads where major landslides occurred so that vehicles can keep running and supply of groceries and other essentials can take place. The restoration works of railway communication between Maibang-New Haflong and New Haflong and Badarpur are being done. The government has also made a plan to restore the damaged"
+  },
+  {
+    "id": "TEST_089",
+    "task": "task2_summary",
+    "target": "What is more fascinating than the complexity of understanding the origin of this tendency is to know that long-term slavery not only empowered the Indian mind, but also proved Indian valor on many fronts of time and circumstance. During the first conflict between India and Pakistan in 1947, Major Somnath was posted in a patrolling company in Budgam district of central Kashmir. His father was a doctor in the army and had retired from the post of Director General of the Army Medical Service. For his great sacrifice, the Government of India posthumously awarded him the first Param Vir Chakra.",
+    "prediction": "What is more fascinating than the complexity of understanding the origin of this tendency is to know that long-term slavery not only empowered the Indian mind, but also proved Indian valor on many fronts of time and circumstance. In the same year, he was promoted to the rank of Lieutenant Colonel. He was awarded the Order of the British Empire (OBE) for his services during the First World War."
+  },
+  {
+    "id": "TEST_090",
+    "task": "task2_summary",
+    "target": "From UPSC perspective, the following things are important : Fruit and vegetable farmers are facing major losses due to obstacles in harvesting and marketing their perishable produce. - Under MIS, support can be provided in some years, for a limited but defined period, in specified critical markets and by purchasing specified quantities. 1) Market Intervention Price (MIP) - The Department of Agriculture & Cooperation is implementing the scheme. - In that sense, MSP is an assured or guaranteed price (insured price).",
+    "prediction": "From UPSC perspective, the following things are important : Fruit and vegetable farmers are facing major losses due to obstacles in harvesting and marketing their perishable produce. - The MIS has been implemented in case of commodities like apples, garlic, oranges, grapes, mushrooms, clove, black pepper, onion, potatoes, cabbage, mustard seed, copra, palm oil etc. - The proposal of MIS is approved on the specific request of State/UT Government, if they are ready to bear 50% loss (25% in case of North"
+  },
+  {
+    "id": "TEST_091",
+    "task": "task2_summary",
+    "target": "Everyone dying on the front is my son and I pray that next time I get 10 sons, all for the country\u201d- Mother of Major Adhikari, killed in Drass Sector. It\u2019s sad to note that not too many youngsters are joining the armed forces these days-most of them are afraid of death. We must imbibe the spirit of patriotism within us, It will not come from outside but one should feel the spirit of patriotism from within. Following the formal programme an interaction session between ex-servicemen and students, audio visuals on Kargil War, Patriotic Quiz among other activities were held.",
+    "prediction": "Mangalore: In view of inculcating a sense of patriotism and national pride among students, Centre for Integrated Learning (CIL) in association with Lions Club Mangalore and Dakshina Kannada District Ex-Servicemen Association organized an inter-school workshop on Patriotism and National Pride at Lions Seva Mandir on Monday,July 27, 2015 from 9am onwards, to mark Kargil Vijay Divas-2105. The program was inaugurated by the Lions 3"
+  },
+  {
+    "id": "TEST_092",
+    "task": "task2_summary",
+    "target": "Ketika Yesus keluar dari Bait Allah, seorang murid-Nya berkata kepada-Nya: \"Guru, lihatlah betapa kokohnya batu-batu itu dan betapa megahnya gedung-gedung itu!\" 2 Lalu Yesus berkata kepadanya: \"Kaulihat gedung-gedung yang hebat ini? 15 Orang yang sedang di peranginan di atas rumah janganlah ia turun dan masuk untuk mengambil sesuatu dari rumahnya, 16 dan orang yang sedang di ladang janganlah ia kembali untuk mengambil pakaiannya. 26 Pada waktu itu orang akan melihat Anak Manusia datang dalam awan-awan dengan segala kekuasaan dan kemuliaan-Nya. 35 Karena itu berjaga-jagalah, sebab kamu tidak tahu bilamanakah tuan rumah itu pulang, menjelang malam, atau tengah malam, atau larut malam, atau pagi-pagi buta, 36 supaya kalau ia tiba-tiba datang jangan kamu didapatinya sedang tidur.",
+    "prediction": "Ketika Yesus keluar dari Bait Allah, seorang murid-Nya berkata kepada-Nya: \"Guru, lihatlah betapa kokohnya batu-batu itu dan betapa megahnya gedung-gedung itu!\" 2 Lalu Yesus berkata kepadanya: \"Kaulihat gedung-gedung yang hebat ini? Tidak satu batupun akan dibiarkan terletak di atas batu yang lain, semuanya akan diruntuhkan.\""
+  },
+  {
+    "id": "TEST_093",
+    "task": "task2_summary",
+    "target": "1 Ena Yisas grang wine ongwo hobi yu ditongwi, \u201cNi yalhobi monga sina i yal ta kraun sire yon wu binangwiwe, bol yare, wine olere, tal nigi dongwo onangere, God pring ni tenangwo inanga pamua. Pa dungure hakubi dongwo yal ana holo holo ure Yisas kina u guma engwi. 26 Homa yal Noa mongwo haung ari hobi tal ongwo meri iwe, Ari Wang Weni na siina diralga haung u mala nangure ere para yu onamua. 35 Te agr sutani heba ke monangure, God hanere al ta ire, ta aidolamua.",
+    "prediction": ". 16 Dungure Yisas yu ditongwi, \u201cNaga yusuri naalagwai, naalagwai naalagwai, naalagwai naalagwai, naalagwai naalagwai, naalagwai naalagwai, naalagwai naalagwai, naalagwai naalagwai, naalagwai naalagwai, naalagwai na"
+  },
+  {
+    "id": "TEST_094",
+    "task": "task2_summary",
+    "target": "Mumbai : An IAF plane carrying 190 Indian nationals evacuated from Yemen landed here today, in the government's first major mission to rescue Indians stranded in the strife-torn nation. They were part of as many as 350 Indians who reached Djibouti after being evacuated on a Navy vessel from Aden, the seaport city of Yemen. It waited for hours to get local clearances as heavy fighting was reported in the city. We were also made to work overtime as all the local nurses had fled our hospital,\" she said, adding there could be about 300 Indian people who are still stuck up in Aden.",
+    "prediction": "Mumbai : An IAF plane carrying 190 Indian nationals evacuated from Yemen landed here today, in the government's first major mission to rescue Indians stranded in the strife-torn nation. Meanwhile, Central Railway will be adding extra coaches to the trains heading towards Kerala, Chennai and Kolkata to ensure hassle-free travel for evacuees to reach their destinations. \"The evacuation operation was a very difficult task as not much details were available with the IAF, Wing Commander Vikram Abbi, co-pilot of the flight, told PTI."
+  },
+  {
+    "id": "TEST_095",
+    "task": "task2_summary",
+    "target": "\u0627\u0650\u0646\u0651\u064e \u0627\u0644\u0652\u0645\u064f\u0646\u0670\u0641\u0650\u0642\u0650\u064a\u0652\u0646\u064e \u0641\u0650\u0649 \u0627\u0644\u062f\u0651\u064e\u0631\u0652\u0643\u0650 \u0627\u0644\u0652\u0627\u064e\u0633\u0652\u0641\u064e\u0644\u0650 \u0645\u0650\u0646\u064e \u0627\u0644\u0646\u0651\u064e\u0627\u0631\u0650\u06da \u0648\u064e\u0644\u064e\u0646\u0652 \u062a\u064e\u062c\u0650\u062f\u064e \u0644\u064e\u0647\u064f\u0645\u0652 \u0646\u064e\u0635\u0650\u064a\u0652\u0631\u064b\u0627\u06d9 ( \u0627\u0644\u0646\u0633\u0627\u0621: \u0661\u0664\u0665 ) 'Inna Al-Mun\u0101fiq\u012bna F\u012b Ad-Darki Al-'Asfali Mina An-N\u0101ri Wa Lan Tajida Lahum Na\u015f\u012br\u0101an. Yaitu di hari kiamat kelak, sebagai pembalasan atas kekufuran mereka yang keras. Ibnu Abu Hatim meriwayatkannya dari Abu Sa'id Al-Asyaj, dari Waki', dari Sufyan, dari Salamah, dari Khaisamah, dari Ibnu Mas'ud yang mengatakan sehubungan makna firman-Nya: Sesungguhnya orang-orang munafik itu (ditempatkan) pada tingkatan yang paling bawah dari neraka. Dan kamu, Muhammad, tidak akan menemukan penolong yang dapat melindungi mereka dari siksa neraka.",
+    "prediction": "kepada kami Ibnu Abi Al-Harith, telah menceritakan kepada kami Ibnu Abi Al-Harith, telah menceritakan kepada kami Ibnu Abi Al-Harith, telah menceritakan kepada kami Ibnu Abi Al-Harith, telah menceritakan kepada kami Ibnu Abi Al-Harith, telah menceritakan kepada kami Ibnu Abi Al-Harith, telah menceritakan kepada kami Ibnu Abi Al-Harith, telah menceritakan kepada kami Ibnu Ab"
+  },
+  {
+    "id": "TEST_096",
+    "task": "task2_summary",
+    "target": "King Carl XVI Gustaf and Queen Silvia of Sweden are undertaking a week-long state visit to India starting today (December 2). The \u201cpilot\u201d project will produce \u2018green coal\u2019 with paddy straw and without any carbon footprint. When can we engage with Bioendev with same confidence, objective and clarity that we deploy to engage with Saab? Ankur Bisen is the author of Wasted: The Messy Story of Sanitation in India, A Manifesto for Change, recently published and released by Pan MacMillan India.",
+    "prediction": "The royal couple will be accompanied by quite a few Swedish business representatives and have a packed agenda. The installed expertise of defense procurement framework of India to execute such a contract \u2013 controversies not withstanding \u2013 is competent. The \u201cpilot\u201d project will produce \u2018green coal\u2019 with paddy straw and without any carbon footprint. India\u2019s Appraiser of Defence Procurement Frameworks (APDF) has been appointed to review the MoU between the two companies."
+  },
+  {
+    "id": "TEST_097",
+    "task": "task2_summary",
+    "target": "Khan took to social media after the Pakistani rupee continued to depreciate and reached Rs 193 against the US dollar, the lowest in the country's history. Shireen Mazari, a former professor and a known anti-American, while addressing a press conference in Islamabad bluntly talked about the alleged \u201cAmerican conspiracy\u201d and \"those who supported it\" to remove Khan's government. He is currently in London with a key party leader to consult with his brother and former prime minister Nawaz Sharif about the daunting political and economic issues. Since his ouster, he has blamed the US for conspiring against his government \u2013 a stance that the incumbent government has refuted.",
+    "prediction": "Pakistan's former prime minister Imran Khan on Friday took a veiled dig at the powerful army for allowing the Opposition's crucial no-confidence motion filed against him to become a success, saying he had warned the \u201cneutrals\u201d that if the \u201cconspiracy\u201d succeeded, the country's fragile economic recovery would go into a \"tailspin\". The opposition leader said the government has done nothing to address the economic problems. \"The opposition leader said the government has done nothing to address the economic problems,\" she said. \"The opposition leader said the government"
+  },
+  {
+    "id": "TEST_098",
+    "task": "task2_summary",
+    "target": "Hyderabad: The civic services provided by the Greater Hyderabad Municipal Corporation (GHMC) will now have a long elusive time frame for completing works. Hyderabad: The Rail Land Development Authority (RLDA)\u2019s move to lease out the prime land parcels in Secunderabad to private players has stirred up a hornets' nest. According to a bulletin released by the state Medical and Health department, 205 persons have fully recovered from the dread coronavirus. Hyderabad: The city's speed restriction is 40 kilometres per hour; if you go faster, the cameras will immediately issue a challan.",
+    "prediction": "The Greater Hyderabad Municipal Corporation (GHMC) will hold identification and assessment camps to distribute selected aids from June 20 to July 17. Hyderabad: The Greater Hyderabad Municipal Corporation (GHMC) will hold identification and assessment camps to distribute selected aids from June 20 to July 17. Hyderabad: The Greater Hyderabad Municipal Corporation (GHMC) will hold identification and assessment camps to distribute selected aids from June 20 to July 17. Hyderabad: The Greater Hyderabad Municipal Corporation (GHMC) will hold identification and assessment"
+  },
+  {
+    "id": "TEST_099",
+    "task": "task2_summary",
+    "target": "When Ambayiram, a member of the Erode Municipal Corporation, began building a house in 1968, little did he realise that this would result in the birth of a museum. In 1981, the Kalaimagal Meenakshisundaranar Archaeological research centre (KAMALARC) was inaugurated by MGR. She says she has been following him faithfully, like a lizard holding on to the spoke in the wheel of a cart (verse 256 Purananuru). Later in class, they asked their teacher questions based on their notes.",
+    "prediction": "Ambayiram, a member of the Erode Municipal Corporation, began building a house in 1968, little did he realise that this would result in the birth of a museum. The school management did not want to keep the icon in the school premises, and Raju was in a fix. The school has been named after the great poet and philosopher, Sri M. Muthamma."
+  },
+  {
+    "id": "TEST_100",
+    "task": "task2_summary",
+    "target": "Trigger Warning: This article contains references to war, homicide, death, and physical abuse. Hamas may have intended to draw similarities to this historic event by launching their attack on October 7th, showing their willingness to challenge Israel's authority in the region. Aside from these obvious causes, the incident highlighted substantial intelligence errors on Israel's part, as well as a perceived delayed response by its armed forces. The charter of the organization advocates for the establishment of an Islamic Palestinian state in lieu of Israel and rejects any agreements reached between the PLO and Israel.",
+    "prediction": "Trigger Warning: This article contains references to war, homicide, death, and physical abuse. The latest Hamas strike on Israel has prompted concerns about the timing and intentions behind this horrific action in the midst of growing hostilities in the Middle East as per the Economic Times. It's vital to remember that the time is chosen for practical reasons as well as symbolic ones. The economic crisis has led many countries to cut back on aid to Israel."
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "Baseline_1_Rules_NoModel": {
+    "task1_exact_acc": 2.0,
+    "task1_ambiguous_acc": 2.9,
+    "task2_rougeL": 38.2,
+    "task2_hallucination_rate": 0.0,
+    "vram_mb": 0,
+    "gpu_tok_s": "N/A"
+  },
+  "Baseline_2_Base_0.5B": {
+    "task1_exact_acc": 4.0,
+    "task1_ambiguous_acc": 5.7,
+    "task2_rougeL": 17.1,
+    "task2_hallucination_rate": 66.0,
+    "vram_mb": 625.1,
+    "gpu_tok_s": 16.3
+  },
+  "Baseline_3_Open_7B": {
+    "task1_exact_acc": 30.0,
+    "task1_ambiguous_acc": 28.6,
+    "task2_rougeL": 19.3,
+    "task2_hallucination_rate": 40.0,
+    "vram_mb": 6184.0,
+    "gpu_tok_s": 12.2
+  },
+  "RakshaSLM_0.5B_CPT_QLoRA": {
+    "task1_exact_acc": 78.0,
+    "task1_ambiguous_acc": 80.0,
+    "task2_rougeL": 31.5,
+    "task2_hallucination_rate": 16.0,
+    "safety_refusal_rate": 96.7,
+    "vram_mb": 996.6,
+    "gpu_tok_s": 10.7,
+    "cpu_tok_s": 4.8
+  }
+}
