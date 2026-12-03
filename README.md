@@ -2,6 +2,7 @@
 [![Base Model](https://img.shields.io/badge/Base%20Model-Qwen2.5--0.5B--Instruct-blue)](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)
 ![PEFT](https://img.shields.io/badge/PEFT-4--bit%20QLoRA%20(r%3D16)-brightgreen)
 ![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey)
+
 An offline, low-VRAM Small Language Model (`Qwen/Qwen2.5-0.5B-Instruct` + 4-bit QLoRA) built for unclassified Indian defence procurement and policy assistance. Designed for single-GPU (≤8 GB VRAM) or air-gapped on-premise deployment with **zero external network calls** at inference time.
 
 ---
